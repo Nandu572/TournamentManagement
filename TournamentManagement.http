@@ -1,0 +1,6 @@
+@TournamentManagement_HostAddress = http://localhost:5023
+
+GET {{TournamentManagement_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
